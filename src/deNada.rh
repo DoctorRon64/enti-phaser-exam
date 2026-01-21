@@ -1,0 +1,55 @@
+POSICIONES INICIALES DE TODOS LOS OBJETOS
+Ninguna. Lee el JSON!
+
+POSICIONES Y COSAS
+- HUD
+this.LvlText = this.add.bitmapText(wide,high-22).setOrigin(1,0)
+this.UIkey = this.add.image(22,high-22).setOrigin(0,0)
+interactUI <- npc.y -24 
+msgUI <- npc.y -32 y luego (wide/2,high/2)
+
+- MENU
+Linea1 y Linea 2 las he dejado
+this.student = this.add.sprite(wide/2 - 85, 39)
+this.npc = this.add.sprite(wide/2 + 60, 40)
+this.startButton = this.add.rectangle(wide/2,high - 100,150,30)
+normal/out <- 0x777777 setScale(1.00)
+down       <- 0x111111 setScale(0.95)
+over       <- 0xAAAAAA setScale(1.05)
+
+- POTION
+dash       <- 0x00FF00
+doubleJump <- 0x00FFFF
+none       <- 0xFFFFFF
+
+TODOS LOS ELEMENTOS
+setOrigin(.5,1)
+
+NPC ZONE
+scene.add.zone(_posX, _posY, this.width + 20, this.height + 5).setOrigin(0.5,1)
+
+FUNCIONES 'INTERESANTES'
+this.add.tween
+this.add.bitmapText
+sprite.setVisible
+sprite.setFrame
+this.add.zone
+sprite.setDepth
+this.input.keyboard.createCursorKeys
+this.input.keyboard.addKey(Phaser.Input.Keyboard.KeyCodes.SPACE).on('up',function(){},this)
+this.input.keyboard.addKey(Phaser.Input.Keyboard.KeyCodes.LEFT)
+this.input.keyboard.addKey(Phaser.Input.Keyboard.KeyCodes.RIGHT)
+this.input.keyboard.addKey(Phaser.Input.Keyboard.KeyCodes.UP)
+this.input.keyboard.addKey(Phaser.Input.Keyboard.KeyCodes.DOWN)
+this.input.keyboard.addKey(Phaser.Input.Keyboard.KeyCodes.E)
+this.input.keyboard.addKey(Phaser.Input.Keyboard.KeyCodes.SPACE).on('down',()=>{})
+sprite.anims.play(key,true).on('animationcomplete-key',function (){}, this);
+zone.body.debugBodyColor = 0xffffff;
+sound.isPlaying
+map.createLayer
+map.getObjectLayer
+Phaser.Math.Vector2
+scene.add.particles <- recomendado: frequency:-1 combinado con ParticleEmitter.explode
+ParticleEmitter.explode
+this.scene.time.delayedCall
+ParticleEmitter.setEmitterAngle

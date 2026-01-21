@@ -1,0 +1,144 @@
+{
+    "Map/SizeTest": {
+        "height": 4300,
+        "width": 2
+    },
+    "activeFile": "level5.tmx",
+    "expandedProjectPaths": [
+        "."
+    ],
+    "fileStates": {
+        "": {
+            "scaleInDock": 1
+        },
+        "#ts-colored-transparent": {
+            "scaleInEditor": 1
+        },
+        "level0.tmx": {
+            "scale": 2.0326041666666668,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 205.40152718700355,
+                "y": 160.13939424998716
+            }
+        },
+        "level0.tmx#ts-colored-transparent": {
+            "scaleInDock": 3,
+            "scaleInEditor": 1
+        },
+        "level0.tmx#ts-monochrome-transparent": {
+            "scaleInDock": 2
+        },
+        "level1.tmx": {
+            "scale": 2,
+            "selectedLayer": 5,
+            "viewCenter": {
+                "x": 288.5,
+                "y": 159.75
+            }
+        },
+        "level1.tmx#tileset_entities": {
+            "scaleInDock": 1
+        },
+        "level1.tmx#tileset_moss": {
+            "scaleInDock": 1
+        },
+        "level1.tmx#tileset_walls": {
+            "scaleInDock": 1
+        },
+        "level1.tmx#ts-monochrome_tilemap_transparent": {
+            "scaleInDock": 4,
+            "scaleInEditor": 1
+        },
+        "level2.tmx": {
+            "expandedObjectLayers": [
+                9
+            ],
+            "scale": 1.4794270833333334,
+            "selectedLayer": 5,
+            "viewCenter": {
+                "x": 119.97887695828197,
+                "y": 96.3210702341137
+            }
+        },
+        "level2.tmx#ts-monochrome_tilemap_transparent": {
+            "scaleInDock": 2
+        },
+        "level3.tmx": {
+            "scale": 3,
+            "selectedLayer": 7,
+            "viewCenter": {
+                "x": 151.83333333333334,
+                "y": 111.83333333333331
+            }
+        },
+        "level3.tmx#ts-monochrome_tilemap_transparent": {
+            "scaleInDock": 3
+        },
+        "level4 - copia.tmx": {
+            "scale": 1.5602430555555555,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 288.0961388672527,
+                "y": 159.91098253032158
+            }
+        },
+        "level4 - copia.tmx#ts-monochrome_tilemap_transparent": {
+            "scaleInDock": 1
+        },
+        "level4.tmx": {
+            "expandedObjectLayers": [
+                9
+            ],
+            "scale": 3,
+            "selectedLayer": 5,
+            "viewCenter": {
+                "x": 414.16666666666663,
+                "y": 236.16666666666669
+            }
+        },
+        "level4.tmx#ts-monochrome_tilemap_transparent": {
+            "scaleInDock": 5.5
+        },
+        "level5.tmx": {
+            "scale": 1.5,
+            "selectedLayer": 5,
+            "viewCenter": {
+                "x": 126,
+                "y": 177.66666666666663
+            }
+        },
+        "level5.tmx#ts-monochrome_tilemap_transparent": {
+            "scaleInDock": 3
+        }
+    },
+    "last.exportedFilePath": "C:/Users/Richard/Desktop/ex_map_av_2526/ex_map_av_2526/assets/tiled/maps",
+    "last.imagePath": "C:/Users/Richard Hebert/OneDrive - U.College of New Technologies SL/Escritorio/ex_map_av_2526/assets/tiled/tilesets",
+    "map.lastUsedExportFilter": "JSON map files (*.tmj *.json)",
+    "map.lastUsedFormat": "tmx",
+    "map.renderOrder": "3",
+    "map.tileHeight": 16,
+    "map.tileWidth": 16,
+    "openFiles": [
+        "level5.tmx"
+    ],
+    "project": "examen_av_2526.tiled-project",
+    "property.type": "string",
+    "recentFiles": [
+        "level5.tmx",
+        "level3.tmx",
+        "level4.tmx",
+        "level2.tmx",
+        "level4 - copia.tmx",
+        "level1.tmx",
+        "level0.tmx"
+    ],
+    "tileset.embedInMap": true,
+    "tileset.margin": 0,
+    "tileset.spacing": 1,
+    "tileset.tileSize": {
+        "height": 16,
+        "width": 16
+    },
+    "tileset.useTransparentColor": true
+}
